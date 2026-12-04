@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Fundamentals — Full One Page</title>
+
+  <!-- 1. EXTERNAL CSS -->
+  <link rel="stylesheet" href="11styles.css">
+
+  <!-- 2. INTERNAL CSS -->
+  <style>
+    /* Internal CSS Demo */
+    .internal-box {
+      background-color: #d4edda;
+      border-left: 4px solid #2e7d32;
+    }
+
+    /* SELECTORS */
+    p {
+      font-size: 12.5px;
+      color: #1f2933;
+    }
+
+    .class-demo {
+      background-color: #d6e4f0;
+      border-left: 3px solid #2c5282;
+    }
+
+    #id-demo {
+      background-color: #e2d9f3;
+      border-left: 3px solid #553c9a;
+    }
+
+    .group-one, .group-two {
+      background-color: #dce7d8;
+      border-left: 3px solid #3b6e4c;
+    }
+
+    .parent-box span {
+      font-weight: bold;
+      color: #1b4f72;
+      text-decoration: underline;
+    }
+
+    /* TYPOGRAPHY */
+    .font-serif {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .font-sans {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 13px;
+      font-style: italic;
+    }
+
+    .font-mono {
+      font-family: "Courier New", monospace;
+      font-size: 12.5px;
+    }
+
+    .line-space {
+      line-height: 1.5;
+      background-color: #dce4ec;
+    }
+
+    /* BASIC TEXT STYLING */
+    .align-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 0 !important;
+      background: transparent !important;
+    }
+
+    .align-left   { text-align: left;   background-color: #d5e0da; padding: 4px 6px; }
+    .align-center { text-align: center; background-color: #d5e0da; padding: 4px 6px; }
+    .align-right  { text-align: right;  background-color: #d5e0da; padding: 4px 6px; }
+
+    .text-decor  { text-decoration: underline; }
+    .text-strike { text-decoration: line-through; margin-left: 10px; }
+    .text-upper  { text-transform: uppercase; }
+    .text-cap    { text-transform: capitalize; margin-left: 10px; }
+    .text-space  { letter-spacing: 2px; word-spacing: 6px; }
+    .text-shadow { font-weight: bold; text-shadow: 1px 1px 2px #7f8c8d; }
+    .text-indent { text-indent: 22px; text-align: justify; width: 100%; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER (External CSS + Inline CSS) -->
+  <header>
+    <!-- 3. INLINE CSS -->
+    <h1 style="font-size: 18px; letter-spacing: 0.8px; color: #f4f6f8;">
+      CSS Fundamentals — Complete Single Page
+    </h1>
+    <p style="font-size: 11.5px; color: #cfd8dc;">
+      Inline, Internal &amp; External CSS | Selectors | Colors | Units | Typography | Basic Text Styling
+    </p>
+  </header>
+
+  <!-- MAIN 3x2 FULL-PAGE GRID -->
+  <main class="grid-container">
+
+    <!-- SECTION 1: INLINE, INTERNAL & EXTERNAL CSS -->
+    <section class="box bg-1">
+      <h2>1. Inline, Internal &amp; External CSS</h2>
+      <div class="box-content">
+        <div id="external-box" class="item">
+          <div><strong>External CSS:</strong> Linked via <code>styles.css</code>. Controls the full-page grid, header, footer, colors, units, and this box.</div>
+        </div>
+        <div class="internal-box item">
+          <div><strong>Internal CSS:</strong> Written inside <code>&lt;style&gt;</code> in <code>&lt;head&gt;</code>. Controls selectors, typography, and text styling.</div>
+        </div>
+        <!-- INLINE CSS -->
+        <div class="item" style="background-color: #f9e79f; border-left: 4px solid #b7950b;">
+          <div><strong>Inline CSS:</strong> Applied directly using the <code>style="..."</code> attribute on this box and the header above.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SELECTORS -->
+    <section class="box bg-2">
+      <h2>2. CSS Selectors</h2>
+      <div class="box-content">
+        <div class="item"><p><strong>Universal (*):</strong> Resets default browser margin &amp; padding.</p></div>
+        <div class="item"><p><strong>Element (p):</strong> Sets default size and color for paragraphs.</p></div>
+        <div class="item class-demo"><p><strong>Class (.class-demo):</strong> Reusable style for multiple elements.</p></div>
+        <div class="item" id="id-demo"><p><strong>ID (#id-demo):</strong> Unique style for a single element.</p></div>
+        <div class="item group-one"><p><strong>Grouping (.group-one, .group-two):</strong> Shared rule for classes.</p></div>
+        <div class="item parent-box"><p><strong>Descendant (.parent-box span):</strong> Styles <span>nested span text</span>.</p></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COLORS -->
+    <section class="box bg-3">
+      <h2>3. CSS Colors</h2>
+      <div class="box-content">
+        <div class="color-bar c-named">Named Color: steelblue</div>
+        <div class="color-bar c-hex">HEX Color: #2e6b5e</div>
+        <div class="color-bar c-rgb">RGB Color: rgb(74, 105, 132)</div>
+        <div class="color-bar c-rgba">RGBA Color: rgba(44, 62, 80, 0.75)</div>
+        <div class="color-bar c-hsl">HSL Color: hsl(210, 35%, 38%)</div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: UNITS -->
+    <section class="box bg-4">
+      <h2>4. CSS Units</h2>
+      <div class="box-content">
+        <div class="unit-track"><div class="unit-bar u-px">px — 175px wide, 12px font</div></div>
+        <div class="unit-track"><div class="unit-bar u-pt">pt — 140pt wide, 9pt font</div></div>
+        <div class="unit-track"><div class="unit-bar u-percent">% — 85% of container width</div></div>
+        <div class="unit-track"><div class="unit-bar u-em">em — 18em relative to parent</div></div>
+        <div class="unit-track"><div class="unit-bar u-rem">rem — 17rem relative to root</div></div>
+        <div class="unit-track"><div class="unit-bar u-vw">vw — 24vw of viewport width</div></div>
+        <div class="unit-track"><div class="unit-bar u-vh">vh — 30vh of viewport height</div></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TYPOGRAPHY -->
+    <section class="box bg-5">
+      <h2>5. Typography</h2>
+      <div class="box-content">
+        <div class="item"><p class="font-serif">Serif: Georgia (Bold, 14px)</p></div>
+        <div class="item"><p class="font-sans">Sans-Serif: Arial (Italic, 13px)</p></div>
+        <div class="item"><p class="font-mono">Monospace: Courier New (12.5px)</p></div>
+        <div class="item">
+          <p><strong>Weights:</strong>
+            <span style="font-weight: 300;">Light</span> |
+            <span style="font-weight: 400;">Normal</span> |
+            <span style="font-weight: 700;">Bold</span>
+          </p>
+        </div>
+        <div class="item line-space">
+          <p><strong>Line Height (1.5):</strong> Controls vertical spacing between lines so multi-line text stays neat and readable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: BASIC TEXT STYLING -->
+    <section class="box bg-6">
+      <h2>6. Basic Text Styling</h2>
+      <div class="box-content">
+        <div class="item align-row">
+          <div class="align-left">Align Left</div>
+          <div class="align-center">Align Center</div>
+          <div class="align-right">Align Right</div>
+        </div>
+        <div class="item">
+          <p><span class="text-decor">Underlined Text</span><span class="text-strike">Line-through Text</span></p>
+        </div>
+        <div class="item">
+          <p><span class="text-upper">uppercase text</span><span class="text-cap">capitalize each word</span></p>
+        </div>
+        <div class="item"><p class="text-space">Letter &amp; Word Spacing</p></div>
+        <div class="item"><p class="text-shadow">Simple Text Shadow Effect</p></div>
+        <div class="item">
+          <p class="text-indent">Text-indent shifts the first line inward while justify aligns both left and right edges cleanly.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Full One-Page Layout (100vh) &mdash; No Scrolling &amp; No Empty White Space
+  </footer>
+
+</body>
+</html>
